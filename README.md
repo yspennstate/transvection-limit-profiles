@@ -8,4 +8,4 @@ The random walk on {0,1}^n∖{0} that adds one uniformly chosen coordinate to an
 
 Paper: [transvection-limit-profiles.pdf](transvection-limit-profiles.pdf)
 
-DOI: [10.5281/zenodo.25614358](https://doi.org/10.5281/zenodo.25614358)
+DOI: [10.5281/zenodo.25627502](https://doi.org/10.5281/zenodo.25627502)
