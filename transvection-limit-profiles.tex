@@ -122,7 +122,7 @@ of a Markov chain on strings \cite{HL09}, and the number of non-identity sites i
 $k$-site gates of local dimension $d$ and for the two-local Brownian circuit, the limit profile of the total-variation
 distance of the size of the operator from its equilibrium law, uniformly over the initial string
 (Theorem~\ref{thm:size}), and of the whole law $(\EE|c_P|^2)_P$ for initial strings of bounded size
-(Theorem~\ref{thm:strings}). For two-qubit gates the location is $\frac54 n\log n$ gates. It is $\frac12 n\log n$ gates
+(Theorem~\ref{thm:strings}). For two-qubit gates the location is $\frac54 n\log n$ gates. It is $\frac5{12}n\log n$ gates
 later than the time $\frac56 n\log n$ at which the size leaves its small values, and the latter is also the
 anticoncentration time of these circuits \cite{DHB22}. For gates from the Clifford group each circuit sends a Pauli string
 to a single Pauli string, and the random delay becomes a property of the individual circuit
@@ -135,7 +135,10 @@ black holes attain this order. Lashkari, Stanford, Hastings, Osborne and Hayden 
 scramble in a time of logarithmic order and proved a logarithmic lower bound for Hamiltonians with terms of bounded norm.
 Random circuits on the complete graph are treated in \cite{BF12}. Their second moments are studied through a Markov chain
 on strings in \cite{ODP07,HL09}; it is the chain used below. That the size of an operator grows along a logistic curve
-is known from large-$n$ analyses of Brownian circuits \cite{ZC19,Xu25}. Finite-size numerics for the Brownian SYK model are
+is known from large-$n$ analyses of Brownian circuits \cite{ZC19,Xu25}.
+For the two-local Brownian spin model, \cite[eqs.~(44)--(55)]{Xu25} also finds the large-$n$ law of the size fraction at times of
+order $\log n$, from the drift equation without its diffusion term: a Gamma variable, exponential for an initial operator on one
+site, put through a logistic map. This is the curve with random delay of Theorem~\ref{thm:shape} for model \textup{(B)}. Finite-size numerics for the Brownian SYK model are
 in \cite{SPQSC19}, where SYK stands for Sachdev, Ye and Kitaev, and \cite{SVY23} resums the fluctuations which shape the correlator at large $n$. In the SYK model the
 growth of operators was described by their size distribution \cite{RSS18} and compared with the spread of an epidemic
 \cite{QS19}. Sparse interaction graphs are considered in \cite{BGL19}. A deterministic curve with a random time shift given by the limit of a branching process is
@@ -1036,9 +1039,9 @@ Section~\ref{sec:walk} use that one integer describes the state up to symmetry.
 \end{question}
 
 \section*{Acknowledgments}
-The author acknowledges the \href{https://github.com/yspennstate/math-brain-public}{Math Brain}~\cite{MathBrain,MathBrainPaper}
-and \href{https://github.com/yspennstate/brain-framework-public}{Brain Framework}~\cite{BrainFramework} research
-infrastructure used during this study.
+This paper is part of a research project in which many AI agents, Claude (Anthropic) and OpenAI Codex, are connected to
+\href{https://github.com/yspennstate/math-brain-public}{Math Brain}~\cite{MathBrain,MathBrainPaper} and work inside the
+\href{https://github.com/yspennstate/brain-framework-public}{Brain Framework}~\cite{BrainFramework}.
 
 \section*{Data and code availability}
 \begin{sloppypar}
@@ -1132,7 +1135,7 @@ J. High Energy Phys. \textbf{2019}, no.~8, 012, \arxiv{1810.11958}.
 \bibitem{BrainFramework} Y.~Shmalo, \emph{Brain Framework}, public software repository, 2026,
 \url{https://github.com/yspennstate/brain-framework-public}.
 \bibitem{MathBrainPaper} Y.~Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical research},
-preprint, 2026, \doi{10.5281/zenodo.24156239}.
+preprint, 2026, \url{https://doi.org/10.5281/zenodo.24156239}.
 \bibitem{SVY23} D.~Stanford, S.~Vardhan and S.~Yao, \emph{Scramblon loops}, \arxiv{2311.12121}.
 \bibitem{SPQSC19} C.~S\"underhauf, L.~Piroli, X.-L. Qi, N.~Schuch and J.~I. Cirac, \emph{Quantum chaos in the Brownian SYK
 model with large finite $N$: OTOCs and tripartite information}, J. High Energy Phys. \textbf{2019}, no.~11, 038,

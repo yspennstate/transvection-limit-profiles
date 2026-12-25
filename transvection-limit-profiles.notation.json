@@ -1,0 +1,974 @@
+{
+  "labels": {
+    "cor:otoc": [
+      "2.5",
+      "6",
+      "theorem.2.5"
+    ],
+    "def:A": [
+      "2.1",
+      "3",
+      "section*.17"
+    ],
+    "def:B": [
+      "2.1",
+      "3",
+      "section*.21"
+    ],
+    "def:C": [
+      "2.3",
+      "5",
+      "section*.45"
+    ],
+    "def:D": [
+      "2.1",
+      "3",
+      "section*.15"
+    ],
+    "def:Delta": [
+      "4",
+      "8",
+      "section*.59"
+    ],
+    "def:Du": [
+      "7.3",
+      "13",
+      "section*.90"
+    ],
+    "def:E1": [
+      "2.5",
+      "6",
+      "section*.50"
+    ],
+    "def:Eexp": [
+      "1",
+      "2",
+      "section*.9"
+    ],
+    "def:F": [
+      "2.2",
+      "4",
+      "section*.33"
+    ],
+    "def:Fn": [
+      "3",
+      "7",
+      "section*.56"
+    ],
+    "def:G": [
+      "2.1",
+      "3",
+      "section*.20"
+    ],
+    "def:Gamma": [
+      "1",
+      "1",
+      "section*.7"
+    ],
+    "def:H": [
+      "5",
+      "10",
+      "section*.73"
+    ],
+    "def:Hv": [
+      "7.3",
+      "14",
+      "section*.94"
+    ],
+    "def:J": [
+      "2.3",
+      "5",
+      "section*.42"
+    ],
+    "def:K": [
+      "2.2",
+      "4",
+      "section*.29"
+    ],
+    "def:Kzero": [
+      "7.3",
+      "14",
+      "section*.93"
+    ],
+    "def:M": [
+      "4",
+      "8",
+      "section*.60"
+    ],
+    "def:MQP": [
+      "2.1",
+      "4",
+      "section*.23"
+    ],
+    "def:N": [
+      "1",
+      "1",
+      "section*.6"
+    ],
+    "def:OP": [
+      "6",
+      "11",
+      "section*.79"
+    ],
+    "def:P": [
+      "2.1",
+      "3",
+      "section*.16"
+    ],
+    "def:PE": [
+      "1",
+      "2",
+      "section*.11"
+    ],
+    "def:PhiN": [
+      "8.2",
+      "15",
+      "section*.97"
+    ],
+    "def:Phim": [
+      "2.3",
+      "5",
+      "section*.47"
+    ],
+    "def:Pt": [
+      "1",
+      "1",
+      "section*.3"
+    ],
+    "def:S0": [
+      "6",
+      "10",
+      "section*.75"
+    ],
+    "def:Stwo": [
+      "3",
+      "7",
+      "section*.53"
+    ],
+    "def:Tdelta": [
+      "4",
+      "9",
+      "section*.68"
+    ],
+    "def:Tex": [
+      "4.1",
+      "8",
+      "section*.62"
+    ],
+    "def:Theta": [
+      "3",
+      "7",
+      "section*.55"
+    ],
+    "def:Tt": [
+      "8.1",
+      "15",
+      "section*.96"
+    ],
+    "def:U": [
+      "1",
+      "1",
+      "section*.2"
+    ],
+    "def:Vm": [
+      "2.3",
+      "5",
+      "section*.46"
+    ],
+    "def:W": [
+      "2.1",
+      "4",
+      "section*.22"
+    ],
+    "def:Wl": [
+      "2.3",
+      "5",
+      "section*.43"
+    ],
+    "def:Z": [
+      "2.3",
+      "5",
+      "section*.40"
+    ],
+    "def:alpha": [
+      "2.2",
+      "4",
+      "section*.36"
+    ],
+    "def:an": [
+      "4",
+      "8",
+      "section*.61"
+    ],
+    "def:beta": [
+      "2.3",
+      "5",
+      "section*.41"
+    ],
+    "def:cP": [
+      "2.1",
+      "3",
+      "section*.18"
+    ],
+    "def:cV": [
+      "3",
+      "7",
+      "section*.54"
+    ],
+    "def:cW": [
+      "3.1",
+      "6",
+      "section*.51"
+    ],
+    "def:calN": [
+      "4",
+      "8",
+      "section*.64"
+    ],
+    "def:cc": [
+      "7",
+      "11",
+      "section*.84"
+    ],
+    "def:comm": [
+      "2.1",
+      "4",
+      "section*.24"
+    ],
+    "def:cone": [
+      "7.3",
+      "14",
+      "section*.95"
+    ],
+    "def:d": [
+      "2.1",
+      "3",
+      "section*.14"
+    ],
+    "def:dtv": [
+      "1",
+      "1",
+      "section*.5"
+    ],
+    "def:ell": [
+      "2.2",
+      "4",
+      "section*.30"
+    ],
+    "def:firstbr": [
+      "3",
+      "7",
+      "section*.52"
+    ],
+    "def:gamma": [
+      "2.2",
+      "4",
+      "section*.37"
+    ],
+    "def:gausspf": [
+      "4",
+      "8",
+      "section*.65"
+    ],
+    "def:gdiff": [
+      "5",
+      "9",
+      "section*.71"
+    ],
+    "def:gen": [
+      "5",
+      "10",
+      "section*.74"
+    ],
+    "def:good": [
+      "7.3",
+      "13",
+      "section*.91"
+    ],
+    "def:hn": [
+      "2.2",
+      "4",
+      "section*.31"
+    ],
+    "def:lambda": [
+      "2.5",
+      "6",
+      "section*.49"
+    ],
+    "def:mbar": [
+      "7",
+      "11",
+      "section*.82"
+    ],
+    "def:mn": [
+      "4.3",
+      "9",
+      "section*.66"
+    ],
+    "def:mutau": [
+      "5",
+      "9",
+      "section*.69"
+    ],
+    "def:n": [
+      "2.1",
+      "3",
+      "section*.13"
+    ],
+    "def:nu": [
+      "2.2",
+      "4",
+      "section*.32"
+    ],
+    "def:oL": [
+      "6",
+      "11",
+      "section*.80"
+    ],
+    "def:pi": [
+      "2.2",
+      "4",
+      "section*.26"
+    ],
+    "def:pnu": [
+      "2.2",
+      "5",
+      "section*.39"
+    ],
+    "def:pp": [
+      "7.3",
+      "13",
+      "section*.92"
+    ],
+    "def:pt": [
+      "2.1",
+      "3",
+      "section*.19"
+    ],
+    "def:q": [
+      "2.2",
+      "4",
+      "section*.38"
+    ],
+    "def:rate": [
+      "8.3",
+      "16",
+      "section*.99"
+    ],
+    "def:rho": [
+      "4",
+      "8",
+      "section*.63"
+    ],
+    "def:rk": [
+      "2.2",
+      "4",
+      "section*.34"
+    ],
+    "def:sigma": [
+      "2.2",
+      "4",
+      "section*.35"
+    ],
+    "def:tau": [
+      "2.2",
+      "4",
+      "section*.28"
+    ],
+    "def:taun": [
+      "2.3",
+      "5",
+      "section*.48"
+    ],
+    "def:tauone": [
+      "3",
+      "8",
+      "section*.58"
+    ],
+    "def:thetam": [
+      "7.2",
+      "12",
+      "section*.88"
+    ],
+    "def:thetaw": [
+      "7.2",
+      "12",
+      "section*.89"
+    ],
+    "def:thzero": [
+      "4",
+      "9",
+      "section*.67"
+    ],
+    "def:tildes": [
+      "6",
+      "11",
+      "section*.78"
+    ],
+    "def:u": [
+      "7",
+      "11",
+      "section*.83"
+    ],
+    "def:varphi": [
+      "8.2",
+      "15",
+      "section*.98"
+    ],
+    "def:w": [
+      "2.2",
+      "4",
+      "section*.25"
+    ],
+    "def:walk": [
+      "1",
+      "1",
+      "section*.1"
+    ],
+    "def:weight": [
+      "1",
+      "1",
+      "section*.4"
+    ],
+    "def:wprime": [
+      "6",
+      "10",
+      "section*.76"
+    ],
+    "def:x": [
+      "2.3",
+      "5",
+      "section*.44"
+    ],
+    "def:xi": [
+      "7.2",
+      "12",
+      "section*.87"
+    ],
+    "def:xn": [
+      "2",
+      "1",
+      "section*.8"
+    ],
+    "def:xstar": [
+      "2.2",
+      "4",
+      "section*.27"
+    ],
+    "def:xzero": [
+      "7",
+      "11",
+      "section*.81"
+    ],
+    "def:yt": [
+      "7.1",
+      "11",
+      "section*.85"
+    ],
+    "def:zed": [
+      "5",
+      "10",
+      "section*.72"
+    ],
+    "def:zeta": [
+      "5",
+      "9",
+      "section*.70"
+    ],
+    "def:zt": [
+      "7.1",
+      "11",
+      "section*.86"
+    ],
+    "eq:A1": [
+      "3.1",
+      "7",
+      "equation.3.1"
+    ],
+    "eq:B1": [
+      "3.2",
+      "7",
+      "equation.3.2"
+    ],
+    "eq:f": [
+      "7.3",
+      "12",
+      "equation.7.3"
+    ],
+    "eq:f0": [
+      "7.4",
+      "13",
+      "equation.7.4"
+    ],
+    "lem:chain": [
+      "2.1",
+      "4",
+      "theorem.2.1"
+    ],
+    "lem:follow": [
+      "3.2",
+      "7",
+      "theorem.3.2"
+    ],
+    "lem:hit": [
+      "7.6",
+      "14",
+      "theorem.7.6"
+    ],
+    "lem:joint": [
+      "6.1",
+      "10",
+      "theorem.6.1"
+    ],
+    "lem:near": [
+      "4.1",
+      "8",
+      "theorem.4.1"
+    ],
+    "lem:reach": [
+      "7.3",
+      "12",
+      "theorem.7.3"
+    ],
+    "rem:bhp": [
+      "7.2",
+      "12",
+      "theorem.7.2"
+    ],
+    "sec:branch": [
+      "3",
+      "6",
+      "section.3"
+    ],
+    "sec:gauss": [
+      "4",
+      "8",
+      "section.4"
+    ],
+    "sec:intro": [
+      "1",
+      "1",
+      "section.1"
+    ],
+    "sec:misc": [
+      "8",
+      "15",
+      "section.8"
+    ],
+    "sec:models": [
+      "2",
+      "3",
+      "section.2"
+    ],
+    "sec:profile": [
+      "8.2",
+      "15",
+      "subsection.8.2"
+    ],
+    "sec:smooth": [
+      "5",
+      "9",
+      "section.5"
+    ],
+    "sec:steps": [
+      "8.1",
+      "15",
+      "subsection.8.1"
+    ],
+    "sec:strings": [
+      "6",
+      "10",
+      "section.6"
+    ],
+    "sec:walk": [
+      "7",
+      "11",
+      "section.7"
+    ],
+    "thm:walk": [
+      "1.1",
+      "1",
+      "theorem.1.1"
+    ]
+  },
+  "pdf": "d81c37720c967ce70496b522d9daa9ccb5d5bd3fc34f7b649a2010e18cdd0f20",
+  "review": {
+    "items": {
+      "70:B^h": {
+        "reason": "Brownian motion attached to the generator h of the Brownian circuit.",
+        "row": 27
+      },
+      "70:C_4": {
+        "reason": "One of the numbered positive constants independent of n.",
+        "row": 67
+      },
+      "70:C_7": {
+        "reason": "One of the numbered positive constants independent of n.",
+        "row": 67
+      },
+      "70:C_9": {
+        "reason": "One of the numbered positive constants independent of n.",
+        "row": 67
+      },
+      "70:C_\\delta": {
+        "reason": "A positive constant independent of n that depends on delta.",
+        "row": 67
+      },
+      "70:D^k": {
+        "reason": "Power of the squared local dimension D with exponent the gate size.",
+        "row": 21
+      },
+      "70:D^{-k}": {
+        "reason": "Negative power of the squared local dimension D.",
+        "row": 21
+      },
+      "70:D^{1-k}": {
+        "reason": "Power of the squared local dimension D in an explicit rate.",
+        "row": 21
+      },
+      "70:F'": {
+        "reason": "Derivative of the drift function F of this row.",
+        "row": 41
+      },
+      "70:M_{QP'}": {
+        "reason": "Matrix entry of the new gate with a second input string.",
+        "row": 31
+      },
+      "70:S^{-\\alpha}": {
+        "reason": "Negative power of the sum S of limits over the children.",
+        "row": 61
+      },
+      "70:W^{(1)}": {
+        "reason": "The first of the independent copies of W listed in this row.",
+        "row": 61
+      },
+      "70:W^{(J)}": {
+        "reason": "The last of the J independent copies of W listed in this row.",
+        "row": 61
+      },
+      "70:W^{-\\alpha}": {
+        "reason": "The limit W raised to minus the exponent alpha of this row.",
+        "row": 44
+      },
+      "70:\\Delta^2": {
+        "reason": "Square of the distance Delta from equilibrium.",
+        "row": 69
+      },
+      "70:\\Delta_2^2": {
+        "reason": "Square of the distance from equilibrium at the stopping time.",
+        "row": 74
+      },
+      "70:\\Phi_1": {
+        "reason": "The limit profile from initial size one, listed in this row.",
+        "row": 19
+      },
+      "70:\\Theta^{-1}": {
+        "reason": "Inverse of the function Theta, that is the deterministic curve.",
+        "row": 64
+      },
+      "70:\\delta^{-b}": {
+        "reason": "Power of the level delta with the exponent b of this row.",
+        "row": 62
+      },
+      "70:\\delta_0^2": {
+        "reason": "Square of the small distance delta zero of this row.",
+        "row": 73
+      },
+      "70:\\mathbbE": {
+        "reason": "This is the expectation symbol, printed once in blackboard type.",
+        "row": 110
+      },
+      "70:\\mathbbR": {
+        "reason": "The standard symbol for the set of real numbers, not special notation.",
+        "row": 0
+      },
+      "70:\\mathbbZ_p": {
+        "reason": "Ring of integers occurring only in a cited title.",
+        "row": 0
+      },
+      "70:\\mathcalF_{\\tau_2}": {
+        "reason": "The history of the chain up to the stopping time tau two.",
+        "row": 77
+      },
+      "70:\\mathrm{Ber}": {
+        "reason": "The Bernoulli law, listed in this row of the table.",
+        "row": 111
+      },
+      "70:\\mathrm{Re}": {
+        "reason": "The standard real part of a complex number, not special notation.",
+        "row": 0
+      },
+      "70:\\mathrm{SL}_n": {
+        "reason": "Name of a matrix group occurring only in a cited title.",
+        "row": 0
+      },
+      "70:\\mathrm{TV}": {
+        "reason": "This is the subscript inside the total variation distance symbol of the row.",
+        "row": 10
+      },
+      "70:\\mathrm{depth}": {
+        "reason": "Number of layers of gates, listed in this row.",
+        "row": 114
+      },
+      "70:\\mathrm{sign}": {
+        "reason": "The standard sign function, not special notation.",
+        "row": 0
+      },
+      "70:\\mathsfX^b_j": {
+        "reason": "Pauli matrix of type b on site j of the Brownian circuit.",
+        "row": 27
+      },
+      "70:\\mb^2": {
+        "reason": "Square of the smaller of m and n minus m.",
+        "row": 91
+      },
+      "70:\\mu_{\\tau_n(s)-2h}": {
+        "reason": "Law of the size at a time slightly before the cutoff window point.",
+        "row": 82
+      },
+      "70:\\mu_{\\tau_n(s)}": {
+        "reason": "Law of the size at the cutoff window point.",
+        "row": 82
+      },
+      "70:\\varepsilon^\\alpha": {
+        "reason": "A small positive number epsilon raised to the ratio alpha.",
+        "row": 44
+      },
+      "70:\\xi": {
+        "reason": "The imbalance of this row with its time index suppressed.",
+        "row": 97
+      },
+      "70:\\xi'": {
+        "reason": "The imbalance of the second copy, listed in this row.",
+        "row": 97
+      },
+      "70:\\xi_t^2": {
+        "reason": "Square of the imbalance at step t.",
+        "row": 97
+      },
+      "70:\\xi_{t+1}": {
+        "reason": "The imbalance at the next step of the walk.",
+        "row": 97
+      },
+      "70:\\xi_{v_1}^2": {
+        "reason": "Square of the imbalance at the start of the second stage.",
+        "row": 97
+      },
+      "70:d_z": {
+        "reason": "The distance from uniform starting at a state z of given weight.",
+        "row": 95
+      },
+      "70:e^2": {
+        "reason": "Square of the jump e of the size chain.",
+        "row": 37
+      },
+      "70:e^\\kappaL": {
+        "reason": "Exponential of kappa times the large constant L of this row.",
+        "row": 80
+      },
+      "70:e^\\kappaT": {
+        "reason": "Exponential of kappa times the first nontrivial branching time T.",
+        "row": 61
+      },
+      "70:e^\\lambda": {
+        "reason": "Exponential of the variable lambda of the closed formula.",
+        "row": 58
+      },
+      "70:e^{-2L/5}": {
+        "reason": "Exponential decay in the large constant L of this row.",
+        "row": 101
+      },
+      "70:e^{-2\\kappa(\\tau-v)}": {
+        "reason": "Exponential relaxation at twice the rate kappa inside a variance integral.",
+        "row": 42
+      },
+      "70:e^{-3}": {
+        "reason": "A numerical constant, the cube of the inverse of Euler's number.",
+        "row": 0
+      },
+      "70:e^{-\\kappa(\\tau-\\tau_2)}": {
+        "reason": "Exponential relaxation at rate kappa since the stopping time tau two.",
+        "row": 42
+      },
+      "70:e^{-\\kappa(\\tau-v)}": {
+        "reason": "Exponential relaxation at rate kappa; v is the variable of integration.",
+        "row": 42
+      },
+      "70:e^{-\\kappa(s-L)}": {
+        "reason": "Exponential in kappa of the window position minus the constant L.",
+        "row": 42
+      },
+      "70:e^{-\\kappaL}": {
+        "reason": "Decaying exponential of kappa times the large constant L.",
+        "row": 80
+      },
+      "70:e^{-\\kappas}": {
+        "reason": "Exponential decay at the relaxation rate kappa in the window variable.",
+        "row": 42
+      },
+      "70:e^{-k\\tau}": {
+        "reason": "Exponential in the gate size k times the time.",
+        "row": 26
+      },
+      "70:e^{-rT}": {
+        "reason": "Exponential decay at rate r over the first nontrivial branching time T.",
+        "row": 61
+      },
+      "70:e^{-s}": {
+        "reason": "Exponential function of the window position s defined in the row.",
+        "row": 2
+      },
+      "70:e^{r\\tau}": {
+        "reason": "Exponential growth at the rate r of this row.",
+        "row": 42
+      },
+      "70:e^{r\\theta}": {
+        "reason": "Behaviour of the curve at minus infinity; theta is its time argument here.",
+        "row": 52
+      },
+      "70:g^2": {
+        "reason": "Square of the coupling g; the square of the difference g is in the smoothing row.",
+        "row": 27
+      },
+      "70:j": {
+        "reason": "A dummy index for positions, values and steps, always bound where it occurs.",
+        "row": 0
+      },
+      "70:j^2": {
+        "reason": "Square of the number of occupied sites drawn from the law nu.",
+        "row": 40
+      },
+      "70:n^2": {
+        "reason": "Square of the number n of sites.",
+        "row": 1
+      },
+      "70:n^{-1/2}": {
+        "reason": "Inverse square root of the number n of sites.",
+        "row": 1
+      },
+      "70:target-row-102@def:Du": {
+        "reason": "The stationary copy u prime and w prime is introduced in the coupling paragraph just before the linked difference.",
+        "row": 102
+      },
+      "70:target-row-110@def:PE": {
+        "reason": "The expectation is used at the linked sentence; P for probability is the standard companion symbol on the same space.",
+        "row": 110
+      },
+      "70:target-row-111@def:pi,lem:joint": {
+        "reason": "Here p is only the generic parameter of the Bernoulli and binomial laws named in this row.",
+        "row": 111
+      },
+      "70:target-row-16@def:oL": {
+        "reason": "The letters O and o are standard Landau symbols; the linked passage introduces the one special form o sub L of one.",
+        "row": 16
+      },
+      "70:target-row-22@def:P": {
+        "reason": "P is introduced at the link; P zero and the identity follow below, and P prime is the second summation string in the gate computation.",
+        "row": 22
+      },
+      "70:target-row-24@def:cP": {
+        "reason": "The coefficients c sub P are introduced at the link; c sub Q is the coefficient of another string in the gate computation above.",
+        "row": 24
+      },
+      "70:target-row-25@def:pt": {
+        "reason": "The link defines p sub t of P; the letter p alone is the same family of weights read as a law on strings.",
+        "row": 25
+      },
+      "70:target-row-30@def:comm": {
+        "reason": "The commutator is written at the link; the adjoint of V and the conjugate coefficient appear in the gate model and gate computation above.",
+        "row": 30
+      },
+      "70:target-row-37@def:K": {
+        "reason": "The bound K is defined at the link, and the jump e is named earlier in the very same sentence.",
+        "row": 37
+      },
+      "70:target-row-4@def:walk,def:W": {
+        "reason": "The linked sentences describe the walk coordinatewise; the second link, the description of model (W), names the state vector x.",
+        "row": 4
+      },
+      "70:target-row-54@def:Vm": {
+        "reason": "V equals V sub one is set in the display after the link, within the sentence that defines W sub m.",
+        "row": 54
+      },
+      "70:target-row-56@cor:otoc": {
+        "reason": "The correlator and the operator Q are in the corollary; the phase omega is defined in the first line of its proof.",
+        "row": 56
+      },
+      "70:target-row-61@def:firstbr,def:Stwo": {
+        "reason": "The independent copies of W with superscripts appear in the sum S written at the first linked place.",
+        "row": 61
+      },
+      "70:target-row-66@lem:follow": {
+        "reason": "The lemma fixes the starting time and exit time; the error, the path y and T sub e open its proof.",
+        "row": 66
+      },
+      "70:target-row-67@eq:B1": {
+        "reason": "The numbered constants stand in the linked display; c and c prime are used in the sentence just before it.",
+        "row": 67
+      },
+      "70:target-row-77@lem:near,def:OP": {
+        "reason": "The history appears at the first link at the stopping time tau two; the second link is the first bounded in probability symbol.",
+        "row": 77
+      },
+      "70:target-row-83@def:mutau": {
+        "reason": "The limit densities f one and f two are named in the sentence that follows the linked definition of the law.",
+        "row": 83
+      },
+      "70:target-row-86@def:H": {
+        "reason": "H is defined at the link; H prime and the probability p zero appear in the second phase of the same proof.",
+        "row": 86
+      },
+      "70:u": {
+        "reason": "Number of ones inside the initial support; elsewhere a bound variable of integration.",
+        "row": 92
+      },
+      "70:u'": {
+        "reason": "The count u for the stationary copy of the walk.",
+        "row": 102
+      },
+      "70:w'_{v_0}": {
+        "reason": "Weight of the stationary copy at the step where the coupling starts.",
+        "row": 102
+      },
+      "70:w^2": {
+        "reason": "Square of the size w in a rate estimate.",
+        "row": 32
+      },
+      "70:w_{3n}": {
+        "reason": "The weight of the walk after three n steps.",
+        "row": 92
+      },
+      "70:w_{\\tau_0}": {
+        "reason": "The weight of the walk at the stopping time tau zero.",
+        "row": 92
+      },
+      "70:w_{v_0}": {
+        "reason": "Weight of the walk at the step where the coupling starts.",
+        "row": 92
+      },
+      "70:x'": {
+        "reason": "Derivative of the deterministic curve x in its differential equation.",
+        "row": 52
+      },
+      "70:x^2": {
+        "reason": "Square of the size fraction x in an explicit drift.",
+        "row": 36
+      },
+      "70:x_j": {
+        "reason": "The j-th coordinate of the state vector x of the walk.",
+        "row": 4
+      },
+      "70:y_0": {
+        "reason": "The initial value of the weight fraction.",
+        "row": 94
+      },
+      "70:y_{t+1}": {
+        "reason": "The weight fraction at the next step of the walk.",
+        "row": 94
+      }
+    },
+    "source": "b99cf2618cd7c2ea000e0d3d32a1d9932cf9d3ffbc4eaa1aa7b58cfb968cf204"
+  },
+  "source": "b99cf2618cd7c2ea000e0d3d32a1d9932cf9d3ffbc4eaa1aa7b58cfb968cf204",
+  "version": "1.0"
+}
